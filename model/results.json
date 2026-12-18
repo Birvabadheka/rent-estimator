@@ -1,0 +1,113 @@
+{
+  "rows": {
+    "train": 36435,
+    "test": 9101
+  },
+  "cross_validation": {
+    "Price-per-sqm rule": {
+      "MAE_EUR": 228.5,
+      "median_error_pct": 19.2,
+      "within_20_pct": 51.3,
+      "R2": 0.768
+    },
+    "Linear regression": {
+      "MAE_EUR": 158.4,
+      "median_error_pct": 11.9,
+      "within_20_pct": 72.5,
+      "R2": 0.861
+    },
+    "Random forest": {
+      "MAE_EUR": 141.2,
+      "median_error_pct": 10.0,
+      "within_20_pct": 78.3,
+      "R2": 0.882
+    },
+    "Gradient boosting": {
+      "MAE_EUR": 135.1,
+      "median_error_pct": 9.6,
+      "within_20_pct": 80.0,
+      "R2": 0.893
+    }
+  },
+  "test": {
+    "Price-per-sqm rule": {
+      "MAE_EUR": 225.6,
+      "median_error_pct": 19.3,
+      "within_20_pct": 51.3,
+      "R2": 0.768
+    },
+    "Gradient boosting": {
+      "MAE_EUR": 130.1,
+      "median_error_pct": 9.5,
+      "within_20_pct": 80.6,
+      "R2": 0.897
+    }
+  },
+  "range_coverage_pct": 80.9,
+  "by_city": {
+    "Berlin": {
+      "MAE_EUR": 159.7,
+      "median_error_pct": 10.8,
+      "within_20_pct": 75.7,
+      "R2": 0.855
+    },
+    "Cologne": {
+      "MAE_EUR": 154.9,
+      "median_error_pct": 11.8,
+      "within_20_pct": 72.4,
+      "R2": 0.813
+    },
+    "Dresden": {
+      "MAE_EUR": 57.1,
+      "median_error_pct": 7.2,
+      "within_20_pct": 92.2,
+      "R2": 0.947
+    },
+    "Frankfurt": {
+      "MAE_EUR": 208.3,
+      "median_error_pct": 11.7,
+      "within_20_pct": 72.6,
+      "R2": 0.862
+    },
+    "Hamburg": {
+      "MAE_EUR": 164.1,
+      "median_error_pct": 11.7,
+      "within_20_pct": 74.0,
+      "R2": 0.863
+    },
+    "Leipzig": {
+      "MAE_EUR": 59.7,
+      "median_error_pct": 8.0,
+      "within_20_pct": 88.0,
+      "R2": 0.931
+    },
+    "Munich": {
+      "MAE_EUR": 239.7,
+      "median_error_pct": 10.9,
+      "within_20_pct": 74.9,
+      "R2": 0.836
+    },
+    "Stuttgart": {
+      "MAE_EUR": 204.4,
+      "median_error_pct": 12.6,
+      "within_20_pct": 68.2,
+      "R2": 0.835
+    }
+  },
+  "importance_EUR": {
+    "size": 307.9,
+    "place": 175.8,
+    "city": 54.4,
+    "year_built": 25.1,
+    "condition": 18.2,
+    "kitchen": 10.3,
+    "flat_type": 8.1,
+    "lift": 4.2,
+    "rooms": 4.0,
+    "floor": 3.6,
+    "cellar": 3.4,
+    "balcony": 2.5,
+    "snapshot": 2.1,
+    "garden": 0.6
+  }
+}
